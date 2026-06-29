@@ -11,6 +11,8 @@
 #include "common/FileSystem.h"
 #include "common/Path.h"
 
+#include "fmt/format.h"
+
 GSTextureCacheSW::GSTextureCacheSW() = default;
 
 GSTextureCacheSW::~GSTextureCacheSW()
